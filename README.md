@@ -82,6 +82,4 @@ When a farmer selects more photos than the limit allows, the first photos disapp
 
 ## Contact
 
-- Email: `your.email@example.com`
-- LinkedIn: `linkedin.com/in/your-profile`
-- Location: `City, Country`
+- GitHub: [@wanmer00](https://github.com/wanmer00)
