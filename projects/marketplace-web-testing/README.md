@@ -19,7 +19,7 @@ The company name, domain, farm names and screenshots are left out of this portfo
 
 | Area | What I covered |
 | --- | --- |
-| Acceptance checklist | All 276 cases in 14 modules (authentication, role-based access, shop, cart, checkout, order lifecycle, courier, farmer, admin, notifications, data integrity, security, UI, regression), run by every tester on the team at least once |
+| Acceptance checklist and test cases | Wrote checklists and test cases for the 276-case acceptance protocol in 14 modules (authentication, role-based access, shop, cart, checkout, order lifecycle, courier, farmer, admin, notifications, data integrity, security, UI, regression) and ran every case; each tester on the team ran each case at least once |
 | Order flow | Customer → admin approval → farmer → courier, checked from each role's account |
 | Farmer panel | Product creation, photo upload, order list |
 | Courier panel | Order list for orders awaiting pickup |

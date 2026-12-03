@@ -1,6 +1,6 @@
 # Test Cases — Farm-to-Table Marketplace
 
-The team's acceptance test checklist has **276 test cases in 14 modules**. Each tester on our QA team, me included, ran every case at least once between 21 September and 29 October 2026. The shared tracker keeps only the last person who marked each case.
+Our acceptance test protocol has **276 test cases in 14 modules**. I wrote checklists for these modules, turned them into the test cases below, and ran every case between 21 September and 29 October 2026. Each tester on the team ran each case at least once; the shared tracker keeps only the last person who marked each case.
 
 Below is a selection of 49 cases that show the test design: boundary values, negative input, role-based access, race conditions and data integrity. They are translated from Azerbaijani; internal links, test accounts and implementation details are left out.
 

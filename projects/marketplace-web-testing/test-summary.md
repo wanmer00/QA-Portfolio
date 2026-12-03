@@ -10,7 +10,7 @@ Numbers come from the team's Trello board and the shared acceptance-checklist tr
 
 | Metric | Value |
 | --- | --- |
-| Acceptance checklist | 276 cases in 14 modules; every tester on the team ran each case at least once ([test-cases.md](test-cases.md)) |
+| Acceptance checklist and test cases | Wrote checklists and test cases for the 276-case protocol (14 modules) and ran every case; each tester ran each case at least once ([test-cases.md](test-cases.md)) |
 | Bug reports written | 14 (2 Blocker, 5 Major, 7 Minor) |
 | Design QA items logged against Figma | 20 mismatch cards + 4 screen summaries (30 checks, see [design-qa-checklist.md](design-qa-checklist.md)) |
 | Teammates' tasks I retested and closed | 17 |
