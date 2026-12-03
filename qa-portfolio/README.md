@@ -1,0 +1,87 @@
+# Elchin Abdullaev — QA Portfolio
+
+Junior Manual QA Engineer. Examples of my work testing a live four-role e-commerce marketplace.
+
+## About me
+
+I am a Junior QA Engineer with hands-on experience in manual testing of a live web application. From September to November 2026 I tested a farm-to-table marketplace with four user roles (customer, farmer, admin, courier). I wrote 14 bug reports, including 2 Blockers in the order flow, checked the admin panel against its Figma designs, and retested the team's fixes before they were closed.
+
+## QA skills
+
+| Area | Skills |
+| --- | --- |
+| Testing types | Functional, end-to-end across roles, UI/visual, responsive, localization, confirmation (retesting) |
+| Test design | Boundary value analysis, equivalence partitioning, consistency checks, negative testing |
+| Documentation | Bug reports (steps, expected/actual, environment, severity/priority), test scenarios, design QA checklists |
+| Process | Defect lifecycle in a task board: report → fix → retest → close or reopen |
+| Tools | Chrome DevTools (device emulation), Firefox, Chrome, Trello, Figma |
+
+## Featured project
+
+### [Farm-to-Table Marketplace — Manual Web Testing](projects/marketplace-web-testing/README.md)
+
+| | |
+| --- | --- |
+| Application | Live e-commerce marketplace: customers buy directly from local farmers |
+| Roles tested | Customer, farmer, admin, courier |
+| Features tested | Order flow, farmer product creation, courier orders, admin notifications (in-app and Telegram), search, product page, home page, admin panel design |
+| Testing types | Functional, end-to-end, responsive (5 widths), localization (Azerbaijani letters), design verification, retesting |
+| Tools | Chrome DevTools, Firefox, Chrome, Trello, Figma |
+| Results | 14 bug reports (2 Blocker, 5 Major, 7 Minor), 30 design checks, 17 teammates' tasks retested and closed, 3 reopened with evidence |
+
+Documents: [bug reports](projects/marketplace-web-testing/bug-reports.md) · [test scenarios](projects/marketplace-web-testing/test-scenarios.md) · [design QA checklist](projects/marketplace-web-testing/design-qa-checklist.md) · [test summary](projects/marketplace-web-testing/test-summary.md)
+
+## Featured bug reports
+
+### Farmer cannot see approved orders — Blocker
+
+The farmer gets a "new order" notification, but the order never appears on the orders page. This blocked the rest of the order and courier tests.
+
+- **Environment:** Firefox 156.0, Windows 11, 1920×1080 · reproduced on 2 of 2 orders
+- **Steps:**
+    1. The customer places an order.
+    2. The admin approves it.
+    3. The farmer opens Notifications and clicks "View orders".
+- **Expected:** the farmer's orders page lists the approved order.
+- **Actual:** "There are no orders at the moment", or a 404 error.
+- **Severity / Priority:** Blocker / Blocker
+
+[Full report →](projects/marketplace-web-testing/bug-reports.md#br-02)
+
+### Search fails when the case of Azerbaijani İ/I or Ə differs — Major
+
+Searching `inək` returns nothing, while `İnək` finds the product. Phone keyboards type a lowercase "i" by default, so many users would get empty results.
+
+- **Environment:** Chrome 155, Windows, 1534×881
+- **Steps:** search for `inək`, `İnək`, `LƏVƏNGİ`, `Ləvəngi`, and `limon` as a control.
+- **Expected:** the same results regardless of case (İ↔i, I↔ı, Ə↔ə).
+- **Actual:** 0 vs 1, and 0 vs 4 results; the control query `limon` works (3).
+- **Severity / Priority:** Major / High
+
+[Full report →](projects/marketplace-web-testing/bug-reports.md#br-01)
+
+### Selecting more than 5 photos silently drops the first ones — Major
+
+When a farmer selects more photos than the limit allows, the first photos disappear without any message.
+
+- **Environment:** Firefox 156.0, Windows 11, 1920×1080
+- **Steps:** Create product → "Choose image" → select 6 photos.
+- **Expected:** a clear limit message; no photo removed without warning.
+- **Actual:** only the last 5 photos are kept; the first one is lost silently.
+- **Severity / Priority:** Major / High
+
+[Full report →](projects/marketplace-web-testing/bug-reports.md#br-03)
+
+[See all 7 featured bug reports →](projects/marketplace-web-testing/bug-reports.md)
+
+## Test documentation
+
+- [Test scenarios](projects/marketplace-web-testing/test-scenarios.md): 8 scenarios, including a cross-role order flow, a boundary-value upload test and a letter-case search table.
+- [Design QA checklist](projects/marketplace-web-testing/design-qa-checklist.md): 30 checks of the admin panel against Figma, with the team's decisions.
+- [Test summary](projects/marketplace-web-testing/test-summary.md): all 14 bug reports and the retesting work.
+
+## Contact
+
+- Email: `your.email@example.com`
+- LinkedIn: `linkedin.com/in/your-profile`
+- Location: `City, Country`
