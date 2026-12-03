@@ -1,15 +1,16 @@
 # Test Summary — Farm-to-Table Marketplace
 
-**Period:** 24 September – 7 November 2026
+**Period:** 21 September – 7 November 2026
 **Scope:** manual testing of the public website and the farmer, courier and admin panels
 **Tracker:** Trello (lists: To Do → In Progress → Testing → Done)
 
-All numbers come from the team's Trello board history. Nothing here is estimated.
+Numbers come from the team's Trello board and the shared acceptance-checklist tracker. Nothing here is estimated.
 
 ## Activity
 
 | Metric | Value |
 | --- | --- |
+| Acceptance checklist | 276 cases in 14 modules; every tester on the team ran each case at least once ([test-cases.md](test-cases.md)) |
 | Bug reports written | 14 (2 Blocker, 5 Major, 7 Minor) |
 | Design QA items logged against Figma | 20 mismatch cards + 4 screen summaries (30 checks, see [design-qa-checklist.md](design-qa-checklist.md)) |
 | Teammates' tasks I retested and closed | 17 |

@@ -1,6 +1,6 @@
 # Test Scenarios — Farm-to-Table Marketplace
 
-These are the scenarios I ran during testing, rebuilt from my bug reports with the same inputs, steps and observed results. The original test-case suite (ID prefixes NTF, ORD, CUR, SHOP) belongs to the team and is not published.
+These are the scenarios I ran during testing, rebuilt from my bug reports with the same inputs, steps and observed results. The formal test cases are in [test-cases.md](test-cases.md).
 
 The **Observed** column shows what I recorded when I ran each scenario. Every listed defect was later fixed or closed (see [test-summary.md](test-summary.md)).
 

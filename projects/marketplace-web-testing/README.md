@@ -1,6 +1,6 @@
 # Farm-to-Table Marketplace — Manual Web Testing
 
-**Role:** QA Engineer Intern (manual testing) · **Since:** September 2026 · **Documented here:** 24 Sep – 7 Nov 2026 · **Tracker:** Trello
+**Role:** QA Engineer Intern (manual testing) · **Since:** September 2026 · **Documented here:** 21 Sep – 7 Nov 2026 · **Tracker:** Trello
 
 ## The application
 
@@ -19,6 +19,7 @@ The company name, domain, farm names and screenshots are left out of this portfo
 
 | Area | What I covered |
 | --- | --- |
+| Acceptance checklist | All 276 cases in 14 modules (authentication, role-based access, shop, cart, checkout, order lifecycle, courier, farmer, admin, notifications, data integrity, security, UI, regression), run by every tester on the team at least once |
 | Order flow | Customer → admin approval → farmer → courier, checked from each role's account |
 | Farmer panel | Product creation, photo upload, order list |
 | Courier panel | Order list for orders awaiting pickup |
@@ -32,7 +33,10 @@ The company name, domain, farm names and screenshots are left out of this portfo
 ## Testing types and techniques
 
 - Functional and end-to-end testing across roles
-- Boundary value analysis: the 5-photo upload limit
+- Boundary value analysis: photo and file-size limits, password and OTP length
+- State transition testing: order and order-line statuses
+- Role-based access checks: each panel opened from the wrong role's account
+- Race-condition checks: two customers buying the last unit, two couriers taking one order
 - Equivalence partitioning: letter-case variants in search, with a control query
 - Consistency checks: the same data or behaviour compared across pages
 - Localization testing: Azerbaijani letters İ/I and Ə
@@ -48,6 +52,7 @@ Firefox, Chrome, Chrome DevTools (device emulation), Trello (bug tracking and ta
 
 | File | What it shows |
 | --- | --- |
+| [test-cases.md](test-cases.md) | Coverage of the 276-case acceptance checklist and 49 selected cases |
 | [bug-reports.md](bug-reports.md) | 7 selected bug reports in one template |
 | [test-scenarios.md](test-scenarios.md) | 8 scenarios I ran, with inputs and observed results |
 | [design-qa-checklist.md](design-qa-checklist.md) | 30 design checks of the admin panel against Figma, with the team's decisions |

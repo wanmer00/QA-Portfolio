@@ -92,7 +92,7 @@ Search is case-insensitive according to Azerbaijani rules: İ↔i, I↔ı, Ə↔
 - `/farmer/orders` shows "There are no orders at the moment", or returns a 404 error.
 - The farmer receives the order notification, but the order is not in the orders list.
 
-**Blocked test cases:** ORD-07, ORD-13, ORD-14 and the tests in the courier (CUR) section of the team's internal test suite, which is not published.
+**Blocked test cases:** ORD-07, ORD-13, ORD-14 and the tests in the courier (CUR) section of the acceptance checklist (see [test-cases.md](test-cases.md)).
 
 **Evidence:** screen recording (not published).
 
@@ -210,6 +210,8 @@ Similar products come from the same category (for example cow's milk or cottage 
 **Analysis**
 
 Products are picked by farmer, not by category. Two options: rename the block to "More from this farmer", or pick products by category.
+
+The team's acceptance checklist (SHOP-30, SHOP-31) intended the block to show the same farmer's products first. So the problem was the mismatch between that logic and the block's name and "See all" link, rather than a coding error.
 
 **Evidence:** screenshot (not published).
 
