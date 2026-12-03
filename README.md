@@ -4,7 +4,9 @@ Junior Manual QA Engineer. Examples of my work testing a live four-role e-commer
 
 ## About me
 
-I am a Junior QA Engineer with hands-on experience in manual testing of a live web application. From September to November 2026 I tested a farm-to-table marketplace with four user roles (customer, farmer, admin, courier). I wrote 14 bug reports, including 2 Blockers in the order flow, checked the admin panel against its Figma designs, and retested the team's fixes before they were closed.
+I am a Junior QA Engineer based in Baku. I completed a QA Diploma at Xploit Academy (Dec 2025 – May 2026) and I am studying Computer Science at Odlar Yurdu University.
+
+Since September 2026 I have been working as a QA Engineer Intern (my second QA internship) on a live farm-to-table marketplace with four user roles: customer, farmer, admin and courier. The documents here cover my work from 24 September to 7 November 2026. In that time I wrote 14 bug reports, including 2 Blockers in the order flow, checked the admin panel against its Figma designs, and retested the team's fixes before they were closed.
 
 ## QA skills
 
@@ -82,4 +84,7 @@ When a farmer selects more photos than the limit allows, the first photos disapp
 
 ## Contact
 
+- Email: [abdullaevelchin@protonmail.com](mailto:abdullaevelchin@protonmail.com)
+- LinkedIn: [linkedin.com/in/elchin-abdullaev](https://www.linkedin.com/in/elchin-abdullaev)
+- Location: Baku, Azerbaijan
 - GitHub: [@wanmer00](https://github.com/wanmer00)

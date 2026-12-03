@@ -1,6 +1,6 @@
 # Farm-to-Table Marketplace — Manual Web Testing
 
-**Role:** QA tester (manual) · **Period:** September – November 2026 · **Tracker:** Trello
+**Role:** QA Engineer Intern (manual testing) · **Since:** September 2026 · **Documented here:** 24 Sep – 7 Nov 2026 · **Tracker:** Trello
 
 ## The application
 
